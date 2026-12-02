@@ -1,0 +1,80 @@
+/* Dr. Morepen audit — palette from the master logo: orange #F37216, royal blue #254AA5 */
+:root {
+  --orange: #F37216;
+  --orange-deep: #C9560A;
+  --blue: #254AA5;
+  --ink: #101A3C;
+  --body: #4A4F63;
+  --muted: #6E6A5E;
+  --cream: #FBF6EF;
+  --sand: #F3ECE2;
+  --paper: #FFFDF9;
+  --line: #E6DCCD;
+  --navy: #101A3C;
+  --navy-text: #F6EFE4;
+  --navy-muted: #B9C0D6;
+}
+
+body { font-family: 'DM Sans', Arial, sans-serif; color: #4A4F63; }
+
+section {
+  background: #FBF6EF;
+  padding: 128px 128px 160px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  counter-increment: page;
+}
+section.sand { background: #F3ECE2; }
+section.navy { background: #101A3C; color: #F6EFE4; }
+
+/* headings */
+.head { display: flex; flex-direction: column; gap: 16px; }
+.eyebrow { font-size: 24px; font-weight: 600; letter-spacing: 4px; text-transform: uppercase; color: #254AA5; }
+.navy .eyebrow { color: #F37216; }
+.title { font-family: 'Fraunces', Georgia, serif; font-size: 72px; font-weight: 400; line-height: 1.08; letter-spacing: -1px; color: #101A3C; }
+.navy .title { color: #F6EFE4; }
+.title i { color: #C9560A; font-style: italic; }
+.navy .title i { color: #F37216; }
+.display { font-family: 'Fraunces', Georgia, serif; font-size: 104px; font-weight: 400; line-height: 1.04; letter-spacing: -2px; color: #101A3C; }
+.display i { color: #C9560A; font-style: italic; }
+.lede { font-size: 32px; line-height: 1.4; color: #4A4F63; }
+.txt { font-size: 24px; line-height: 1.4; color: #4A4F63; }
+.txt b { color: #101A3C; }
+.strong { font-size: 24px; font-weight: 700; line-height: 1.3; color: #101A3C; }
+.h3 { font-family: 'Fraunces', Georgia, serif; font-size: 36px; font-weight: 500; line-height: 1.15; color: #101A3C; }
+.num { font-family: 'Fraunces', Georgia, serif; font-size: 44px; font-weight: 400; line-height: 1; color: #C9560A; }
+.label { font-size: 24px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: #6E6A5E; }
+
+/* footer band */
+.foot { position: absolute; left: 128px; bottom: 64px; width: 1664px; display: flex; justify-content: space-between; align-items: center; }
+.foot .fl { font-size: 24px; color: #6E6A5E; }
+.foot .pg { font-size: 24px; font-weight: 600; color: #254AA5; }
+.foot .pg::after { content: counter(page, decimal-leading-zero); }
+.navy .foot .fl { color: #B9C0D6; }
+.navy .foot .pg { color: #F37216; }
+
+/* surfaces */
+.card { background: #FFFDF9; border: 1px solid #E6DCCD; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 12px; }
+.shot { background: #FFFFFF; border: 1px solid #E6DCCD; border-radius: 16px; object-fit: contain; box-shadow: 0 8px 32px rgba(16,26,60,.08); }
+.photo { object-fit: cover; border-radius: 16px; }
+.chip { font-size: 24px; font-weight: 600; color: #101A3C; background: #FCE3D0; border-radius: 999px; padding: 4px 16px; align-self: flex-start; }
+.chip.blue { background: #DEE5F6; color: #1B3A86; }
+
+/* audit markers */
+.mk { position: absolute; width: 48px; height: 48px; border-radius: 50%; background: #F37216; border: 3px solid #FFFDF9; color: #101A3C; font-size: 24px; font-weight: 700; line-height: 42px; text-align: center; box-shadow: 0 4px 12px rgba(16,26,60,.25); }
+.badge { width: 40px; height: 40px; border-radius: 50%; background: #F37216; color: #101A3C; font-size: 22px; font-weight: 700; line-height: 40px; text-align: center; flex: none; }
+
+/* tables */
+.tbl { width: 100%; font-size: 24px; color: #4A4F63; }
+.tbl th { text-align: left; color: #101A3C; font-weight: 700; }
+.hi { color: #C9560A; }
+
+/* motion: arrive within a second */
+@keyframes rise { from { opacity: 0; transform: translateY(24px); } }
+@keyframes fadein { from { opacity: 0; } }
+.r1 { animation: rise .6s ease-out both; }
+.r2 { animation: rise .6s ease-out .15s both; }
+.r3 { animation: rise .6s ease-out .3s both; }
+.r4 { animation: rise .6s ease-out .45s both; }
+.fi { animation: fadein .9s ease-out .2s both; }
