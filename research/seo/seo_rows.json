@@ -1,0 +1,760 @@
+[
+ {
+  "u": "https://www.drmorepenpharmacy.com/",
+  "code": "200",
+  "title": "Dr Morepen Pharmacy",
+  "desc": "Shop medicines, personal care & wellness products at great discounts.",
+  "canon": "https://www.drmorepenpharmacy.com",
+  "robots": "index, follow",
+  "h1": 2,
+  "ld": [
+   "Offer",
+   "OfferCatalog",
+   "Pharmacy"
+  ],
+  "kb": 773
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/About-Us",
+  "code": "200",
+  "title": null,
+  "desc": null,
+  "canon": null,
+  "robots": null,
+  "h1": 1,
+  "ld": [],
+  "kb": 65
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/privacy-policy",
+  "code": "404",
+  "title": "404: This page could not be found.",
+  "desc": null,
+  "canon": null,
+  "robots": "noindex",
+  "h1": 2,
+  "ld": [],
+  "kb": 50
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/terms-and-conditions",
+  "code": "404",
+  "title": "404: This page could not be found.",
+  "desc": null,
+  "canon": null,
+  "robots": "noindex",
+  "h1": 2,
+  "ld": [],
+  "kb": 50
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/Contact-Us",
+  "code": "200",
+  "title": null,
+  "desc": null,
+  "canon": null,
+  "robots": null,
+  "h1": 1,
+  "ld": [],
+  "kb": 53
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/shiping-policy",
+  "code": "200",
+  "title": null,
+  "desc": null,
+  "canon": null,
+  "robots": null,
+  "h1": 2,
+  "ld": [],
+  "kb": 53
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/payments-returns-refund",
+  "code": "200",
+  "title": null,
+  "desc": null,
+  "canon": null,
+  "robots": null,
+  "h1": 2,
+  "ld": [],
+  "kb": 63
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/QrScanner",
+  "code": "200",
+  "title": null,
+  "desc": null,
+  "canon": null,
+  "robots": null,
+  "h1": 1,
+  "ld": [],
+  "kb": 53
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/faq",
+  "code": "200",
+  "title": null,
+  "desc": null,
+  "canon": null,
+  "robots": null,
+  "h1": 1,
+  "ld": [],
+  "kb": 76
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/product/bevon-drops-15ml",
+  "code": "200",
+  "title": "Bevon Drops 15ml | Dr Morepen Pharmacy",
+  "desc": "Buy Bevon Drops 15ml at \u20b954.59 (MRP \u20b960.65) Save 10% Fast delivery, authentic products, ca",
+  "canon": "https://www.drmorepenpharmacy.com/product/bevon-drops-15ml",
+  "robots": "index, follow",
+  "h1": 5,
+  "ld": [
+   "AggregateOffer",
+   "Brand",
+   "Offer",
+   "Organization",
+   "Product",
+   "PropertyValue"
+  ],
+  "kb": 423
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/product/glizid-m-xr-tab-30mg-15s",
+  "code": "200",
+  "title": "Glizid M XR Tab 30mg 15s | Dr Morepen Pharmacy",
+  "desc": "Buy Glizid M XR Tab 30mg 15s at \u20b9137.8 Fast delivery, authentic products, cash on delivery",
+  "canon": "https://www.drmorepenpharmacy.com/product/glizid-m-xr-tab-30mg-15s",
+  "robots": "index, follow",
+  "h1": 5,
+  "ld": [
+   "Brand",
+   "Offer",
+   "Organization",
+   "Product",
+   "PropertyValue"
+  ],
+  "kb": 401
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/product/oxramet-xr-10mg1000mg-tablet",
+  "code": "200",
+  "title": "Oxramet XR 10mg/1000mg Tablet | Dr Morepen Pharmacy",
+  "desc": "Buy Oxramet XR 10mg/1000mg Tablet at \u20b9112.22 (MRP \u20b9124.69) Save 10% Fast delivery, authent",
+  "canon": "https://www.drmorepenpharmacy.com/product/oxramet-xr-10mg1000mg-tablet",
+  "robots": "index, follow",
+  "h1": 8,
+  "ld": [
+   "AggregateOffer",
+   "Brand",
+   "Offer",
+   "Organization",
+   "Product",
+   "PropertyValue"
+  ],
+  "kb": 435
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/product/dypen-plus-tablet-diclofenac-50mg-paracetamol-325mg",
+  "code": "200",
+  "title": "Dypen Plus Tablet Diclofenac 50mg + Paracetamol 325mg | Dr Morepen Pharmacy",
+  "desc": "Buy Dypen Plus Tablet Diclofenac 50mg + Paracetamol 325mg at \u20b920.81 (MRP \u20b934.69) Save 40% ",
+  "canon": "https://www.drmorepenpharmacy.com/product/dypen-plus-tablet-diclofenac-50mg-paracetamol-325mg",
+  "robots": "index, follow",
+  "h1": 6,
+  "ld": [
+   "AggregateOffer",
+   "Brand",
+   "Offer",
+   "Organization",
+   "Product",
+   "PropertyValue"
+  ],
+  "kb": 412
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/product/eyecirque-advance-under-eye-gel-serum-30gm",
+  "code": "200",
+  "title": "Eyecirque Advance Under Eye Gel Serum 30gm | Dr Morepen Pharmacy",
+  "desc": "Buy Eyecirque Advance Under Eye Gel Serum 30gm at \u20b9849.3 (MRP \u20b9894) Save 5% Fast delivery,",
+  "canon": "https://www.drmorepenpharmacy.com/product/eyecirque-advance-under-eye-gel-serum-30gm",
+  "robots": "index, follow",
+  "h1": 3,
+  "ld": [
+   "AggregateOffer",
+   "Brand",
+   "Offer",
+   "Organization",
+   "Product",
+   "PropertyValue"
+  ],
+  "kb": 393
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/product/im-fasten-free-back-support-eb537-l-xl-1s-1s",
+  "code": "200",
+  "title": "IM Fasten Free Back Support Eb537 L/ XL 1s 1s | Dr Morepen Pharmacy",
+  "desc": "Buy IM Fasten Free Back Support Eb537 L/ XL 1s 1s at \u20b92946.9 (MRP \u20b93102) Save 5% Fast deli",
+  "canon": "https://www.drmorepenpharmacy.com/product/im-fasten-free-back-support-eb537-l-xl-1s-1s",
+  "robots": "index, follow",
+  "h1": 3,
+  "ld": [
+   "AggregateOffer",
+   "Brand",
+   "Offer",
+   "Organization",
+   "Product",
+   "PropertyValue"
+  ],
+  "kb": 399
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/product/silpertic-tablet-10s",
+  "code": "200",
+  "title": "Silpertic Tablet 10s | Dr Morepen Pharmacy",
+  "desc": "Buy Silpertic Tablet 10s at \u20b9224.1 (MRP \u20b9249) Save 10% Fast delivery, authentic products, ",
+  "canon": "https://www.drmorepenpharmacy.com/product/silpertic-tablet-10s",
+  "robots": "index, follow",
+  "h1": 5,
+  "ld": [
+   "AggregateOffer",
+   "Brand",
+   "Offer",
+   "Organization",
+   "Product",
+   "PropertyValue"
+  ],
+  "kb": 422
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/product/qtfice-forte-tab-30s",
+  "code": "200",
+  "title": "QTFICE Forte Tab 30s | Dr Morepen Pharmacy",
+  "desc": "Buy QTFICE Forte Tab 30s at \u20b93960 (MRP \u20b94400) Save 10% Fast delivery, authentic products, ",
+  "canon": "https://www.drmorepenpharmacy.com/product/qtfice-forte-tab-30s",
+  "robots": "index, follow",
+  "h1": 3,
+  "ld": [
+   "AggregateOffer",
+   "Brand",
+   "Offer",
+   "Organization",
+   "Product",
+   "PropertyValue"
+  ],
+  "kb": 392
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/product/jandj-baby-buds-60s",
+  "code": "200",
+  "title": "J&j Baby Buds 60s | Dr Morepen Pharmacy",
+  "desc": "Buy J&j Baby Buds 60s at \u20b966.5 (MRP \u20b970) Save 5% Fast delivery, authentic products, cash o",
+  "canon": "https://www.drmorepenpharmacy.com/product/jandj-baby-buds-60s",
+  "robots": "index, follow",
+  "h1": 5,
+  "ld": [
+   "AggregateOffer",
+   "Brand",
+   "Offer",
+   "Organization",
+   "Product",
+   "PropertyValue"
+  ],
+  "kb": 402
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/product/dove-conditioner-dryness-care-180ml",
+  "code": "200",
+  "title": "Dove Conditioner Dryness Care 180Ml | Dr Morepen Pharmacy",
+  "desc": "Buy Dove Conditioner Dryness Care 180Ml at \u20b9270.75 (MRP \u20b9285) Save 5% Fast delivery, authe",
+  "canon": "https://www.drmorepenpharmacy.com/product/dove-conditioner-dryness-care-180ml",
+  "robots": "index, follow",
+  "h1": 4,
+  "ld": [
+   "AggregateOffer",
+   "Brand",
+   "Offer",
+   "Organization",
+   "Product",
+   "PropertyValue"
+  ],
+  "kb": 408
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/product/lipirose-as-10mg-capsule-10s",
+  "code": "200",
+  "title": "Lipirose AS 10mg Capsule 10s | Dr Morepen Pharmacy",
+  "desc": "Buy Lipirose AS 10mg Capsule 10s at \u20b976.23 (MRP \u20b984.7) Save 10% Fast delivery, authentic p",
+  "canon": "https://www.drmorepenpharmacy.com/product/lipirose-as-10mg-capsule-10s",
+  "robots": "index, follow",
+  "h1": 6,
+  "ld": [
+   "AggregateOffer",
+   "Brand",
+   "Offer",
+   "Organization",
+   "Product",
+   "PropertyValue"
+  ],
+  "kb": 416
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/product/tedibar-spoo-gentle-baby-shampoo-200ml",
+  "code": "200",
+  "title": "Tedibar Spoo Gentle Baby shampoo 200ml | Dr Morepen Pharmacy",
+  "desc": "Buy Tedibar Spoo Gentle Baby shampoo 200ml at \u20b9445.67 (MRP \u20b9495.19) Save 10% Fast delivery",
+  "canon": "https://www.drmorepenpharmacy.com/product/tedibar-spoo-gentle-baby-shampoo-200ml",
+  "robots": "index, follow",
+  "h1": 3,
+  "ld": [
+   "AggregateOffer",
+   "Brand",
+   "Offer",
+   "Organization",
+   "Product",
+   "PropertyValue"
+  ],
+  "kb": 393
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/product/visanne-2mg-tablet-14s",
+  "code": "200",
+  "title": "Visanne 2mg Tablet 14s | Dr Morepen Pharmacy",
+  "desc": "Buy Visanne 2mg Tablet 14s at \u20b93568.5 (MRP \u20b93965) Save 10% Fast delivery, authentic produc",
+  "canon": "https://www.drmorepenpharmacy.com/product/visanne-2mg-tablet-14s",
+  "robots": "index, follow",
+  "h1": 3,
+  "ld": [
+   "AggregateOffer",
+   "Brand",
+   "Offer",
+   "Organization",
+   "Product",
+   "PropertyValue"
+  ],
+  "kb": 415
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/product/reflex-ace-capsule-14s",
+  "code": "200",
+  "title": "Reflex Ace Capsule 14s | Dr Morepen Pharmacy",
+  "desc": "Buy Reflex Ace Capsule 14s at \u20b9641.7 (MRP \u20b9713) Save 10% Fast delivery, authentic products",
+  "canon": "https://www.drmorepenpharmacy.com/product/reflex-ace-capsule-14s",
+  "robots": "index, follow",
+  "h1": 6,
+  "ld": [
+   "AggregateOffer",
+   "Brand",
+   "Offer",
+   "Organization",
+   "Product",
+   "PropertyValue"
+  ],
+  "kb": 414
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/product/mycept-250mg-tab-10s",
+  "code": "200",
+  "title": "Mycept 250mg tab 10s | Dr Morepen Pharmacy",
+  "desc": "Buy Mycept 250mg tab 10s at \u20b9309.63 (MRP \u20b9344.03) Save 10% Fast delivery, authentic produc",
+  "canon": "https://www.drmorepenpharmacy.com/product/mycept-250mg-tab-10s",
+  "robots": "index, follow",
+  "h1": 3,
+  "ld": [
+   "AggregateOffer",
+   "Brand",
+   "Offer",
+   "Organization",
+   "Product",
+   "PropertyValue"
+  ],
+  "kb": 392
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/product/lox-spray-10percent-50ml",
+  "code": "200",
+  "title": "Lox Spray 10% 50Ml | Dr Morepen Pharmacy",
+  "desc": "Buy Lox Spray 10% 50Ml at \u20b9778.5 (MRP \u20b9865) Save 10% Fast delivery, authentic products, ca",
+  "canon": "https://www.drmorepenpharmacy.com/product/lox-spray-10percent-50ml",
+  "robots": "index, follow",
+  "h1": 3,
+  "ld": [
+   "AggregateOffer",
+   "Brand",
+   "Offer",
+   "Organization",
+   "Product",
+   "PropertyValue"
+  ],
+  "kb": 393
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/product/vicks-vaporub-xtra-storng-25ml",
+  "code": "200",
+  "title": "Vicks Vaporub Xtra Storng 25ml | Dr Morepen Pharmacy",
+  "desc": "Buy Vicks Vaporub Xtra Storng 25ml at \u20b9111.15 (MRP \u20b9117) Save 5% Fast delivery, authentic ",
+  "canon": "https://www.drmorepenpharmacy.com/product/vicks-vaporub-xtra-storng-25ml",
+  "robots": "index, follow",
+  "h1": 4,
+  "ld": [
+   "AggregateOffer",
+   "Brand",
+   "Offer",
+   "Organization",
+   "Product",
+   "PropertyValue"
+  ],
+  "kb": 402
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/product/glimy-m-1mg-tablet",
+  "code": "200",
+  "title": "Glimy M 1mg Tablet | Dr Morepen Pharmacy",
+  "desc": "Buy Glimy M 1mg Tablet at \u20b9192.15 (MRP \u20b9213.5) Save 10% Fast delivery, authentic products,",
+  "canon": "https://www.drmorepenpharmacy.com/product/glimy-m-1mg-tablet",
+  "robots": "index, follow",
+  "h1": 7,
+  "ld": [
+   "AggregateOffer",
+   "Brand",
+   "Offer",
+   "Organization",
+   "Product",
+   "PropertyValue"
+  ],
+  "kb": 438
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/product/montyco-lc-kid-tablet-10s",
+  "code": "200",
+  "title": "Montyco LC Kid Tablet 10s | Dr Morepen Pharmacy",
+  "desc": "Buy Montyco LC Kid Tablet 10s at \u20b994.85 (MRP \u20b9135.5) Save 30% Fast delivery, authentic pro",
+  "canon": "https://www.drmorepenpharmacy.com/product/montyco-lc-kid-tablet-10s",
+  "robots": "index, follow",
+  "h1": 3,
+  "ld": [
+   "AggregateOffer",
+   "Brand",
+   "Offer",
+   "Organization",
+   "Product",
+   "PropertyValue"
+  ],
+  "kb": 406
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/product/udapa-5mg-tablet-10s",
+  "code": "200",
+  "title": "Udapa 5mg Tablet 10s | Dr Morepen Pharmacy",
+  "desc": "Buy Udapa 5mg Tablet 10s at \u20b9106.73 (MRP \u20b9118.59) Save 10% Fast delivery, authentic produc",
+  "canon": "https://www.drmorepenpharmacy.com/product/udapa-5mg-tablet-10s",
+  "robots": "index, follow",
+  "h1": 7,
+  "ld": [
+   "AggregateOffer",
+   "Brand",
+   "Offer",
+   "Organization",
+   "Product",
+   "PropertyValue"
+  ],
+  "kb": 423
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/product/mugli-ghuti-180-180ml",
+  "code": "200",
+  "title": "Mugli Ghuti 180 180Ml | Dr Morepen Pharmacy",
+  "desc": "Buy Mugli Ghuti 180 180Ml at \u20b995.95 (MRP \u20b9101) Save 5% Fast delivery, authentic products, ",
+  "canon": "https://www.drmorepenpharmacy.com/product/mugli-ghuti-180-180ml",
+  "robots": "index, follow",
+  "h1": 5,
+  "ld": [
+   "AggregateOffer",
+   "Brand",
+   "Offer",
+   "Organization",
+   "Product"
+  ],
+  "kb": 396
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/product/yurpeak-5mg-kwikpen-06ml",
+  "code": "200",
+  "title": "Yurpeak 5mg KwikPen 0.6ml | Dr Morepen Pharmacy",
+  "desc": "Buy Yurpeak 5mg KwikPen 0.6ml at \u20b914765.4 (MRP \u20b916406) Save 10% Fast delivery, authentic p",
+  "canon": "https://www.drmorepenpharmacy.com/product/yurpeak-5mg-kwikpen-06ml",
+  "robots": "index, follow",
+  "h1": 3,
+  "ld": [
+   "AggregateOffer",
+   "Brand",
+   "Offer",
+   "Organization",
+   "Product",
+   "PropertyValue"
+  ],
+  "kb": 392
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/product/himalaya-baby-wash-refreshing-100ml",
+  "code": "200",
+  "title": "Himalaya Baby Wash Refreshing 100Ml | Dr Morepen Pharmacy",
+  "desc": "Buy Himalaya Baby Wash Refreshing 100Ml at \u20b9117 (MRP \u20b9130) Save 10% Fast delivery, authent",
+  "canon": "https://www.drmorepenpharmacy.com/product/himalaya-baby-wash-refreshing-100ml",
+  "robots": "index, follow",
+  "h1": 5,
+  "ld": [
+   "AggregateOffer",
+   "Brand",
+   "Offer",
+   "Organization",
+   "Product"
+  ],
+  "kb": 400
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/product/vonogress-20-mg-tab-10s",
+  "code": "200",
+  "title": "Vonogress 20 mg Tab 10s | Dr Morepen Pharmacy",
+  "desc": "Buy Vonogress 20 mg Tab 10s at \u20b9176.34 (MRP \u20b9195.93) Save 10% Fast delivery, authentic pro",
+  "canon": "https://www.drmorepenpharmacy.com/product/vonogress-20-mg-tab-10s",
+  "robots": "index, follow",
+  "h1": 3,
+  "ld": [
+   "AggregateOffer",
+   "Brand",
+   "Offer",
+   "Organization",
+   "Product",
+   "PropertyValue"
+  ],
+  "kb": 392
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/product/bvigor-sugar-free-cherry-tab-90s",
+  "code": "200",
+  "title": "Bvigor Sugar Free Cherry Tab 90S | Dr Morepen Pharmacy",
+  "desc": "Buy Bvigor Sugar Free Cherry Tab 90S at \u20b9669.6 (MRP \u20b9744) Save 10% Fast delivery, authenti",
+  "canon": "https://www.drmorepenpharmacy.com/product/bvigor-sugar-free-cherry-tab-90s",
+  "robots": "index, follow",
+  "h1": 3,
+  "ld": [
+   "AggregateOffer",
+   "Brand",
+   "Offer",
+   "Organization",
+   "Product"
+  ],
+  "kb": 392
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/product/dalstep-10mg-tablet-10s",
+  "code": "200",
+  "title": "Dalstep 10mg Tablet 10s | Dr Morepen Pharmacy",
+  "desc": "Buy Dalstep 10mg Tablet 10s at \u20b9467.44 (MRP \u20b9519.38) Save 10% Fast delivery, authentic pro",
+  "canon": "https://www.drmorepenpharmacy.com/product/dalstep-10mg-tablet-10s",
+  "robots": "index, follow",
+  "h1": 6,
+  "ld": [
+   "AggregateOffer",
+   "Brand",
+   "Offer",
+   "Organization",
+   "Product",
+   "PropertyValue"
+  ],
+  "kb": 407
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/product/haldiram-aloo-bhujia-420-gm",
+  "code": "200",
+  "title": "Haldiram Aloo Bhujia 420 Gm | Dr Morepen Pharmacy",
+  "desc": "Buy Haldiram Aloo Bhujia 420 Gm at \u20b9110 Fast delivery, authentic products, cash on deliver",
+  "canon": "https://www.drmorepenpharmacy.com/product/haldiram-aloo-bhujia-420-gm",
+  "robots": "index, follow",
+  "h1": 3,
+  "ld": [
+   "Brand",
+   "Offer",
+   "Organization",
+   "Product",
+   "PropertyValue"
+  ],
+  "kb": 396
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/product/pigeon-softlatch-20-9-ll-1s",
+  "code": "200",
+  "title": "Pigeon Softlatch 2.0 9+ Ll 1S | Dr Morepen Pharmacy",
+  "desc": "Buy Pigeon Softlatch 2.0 9+ Ll 1S at \u20b9199.5 (MRP \u20b9210) Save 5% Fast delivery, authentic pr",
+  "canon": "https://www.drmorepenpharmacy.com/product/pigeon-softlatch-20-9-ll-1s",
+  "robots": "index, follow",
+  "h1": 5,
+  "ld": [
+   "AggregateOffer",
+   "Brand",
+   "Offer",
+   "Organization",
+   "Product"
+  ],
+  "kb": 400
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/product/otrivin-nasal-spray-peadiatric-10ml",
+  "code": "200",
+  "title": "Otrivin Nasal Spray Peadiatric 10ml | Dr Morepen Pharmacy",
+  "desc": "Buy Otrivin Nasal Spray Peadiatric 10ml at \u20b939.59 (MRP \u20b943.99) Save 10% Fast delivery, aut",
+  "canon": "https://www.drmorepenpharmacy.com/product/otrivin-nasal-spray-peadiatric-10ml",
+  "robots": "index, follow",
+  "h1": 6,
+  "ld": [
+   "AggregateOffer",
+   "Brand",
+   "Offer",
+   "Organization",
+   "Product",
+   "PropertyValue"
+  ],
+  "kb": 415
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/product/thyrox-75mcg-tablet-100s",
+  "code": "200",
+  "title": "Thyrox 75mcg Tablet 100s | Dr Morepen Pharmacy",
+  "desc": "Buy Thyrox 75mcg Tablet 100s at \u20b9166.64 (MRP \u20b9185.16) Save 10% Fast delivery, authentic pr",
+  "canon": "https://www.drmorepenpharmacy.com/product/thyrox-75mcg-tablet-100s",
+  "robots": "index, follow",
+  "h1": 6,
+  "ld": [
+   "AggregateOffer",
+   "Brand",
+   "Offer",
+   "Organization",
+   "Product",
+   "PropertyValue"
+  ],
+  "kb": 425
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/category/chronic",
+  "code": "200",
+  "title": "Chronic | Dr Morepen Pharmacy",
+  "desc": "Shop from 16895+ authentic medicines, personal care & wellness products. Best prices, fast",
+  "canon": "https://www.drmorepenpharmacy.com/products",
+  "robots": "index, follow",
+  "h1": 1,
+  "ld": [],
+  "kb": 1956
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/category/chronic-",
+  "code": "200",
+  "title": "Chronic- | Dr Morepen Pharmacy",
+  "desc": "Shop from 16895+ authentic medicines, personal care & wellness products. Best prices, fast",
+  "canon": "https://www.drmorepenpharmacy.com/products",
+  "robots": "index, follow",
+  "h1": 1,
+  "ld": [],
+  "kb": 1956
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/category/surgical-basic",
+  "code": "200",
+  "title": "Surgical-basic | Dr Morepen Pharmacy",
+  "desc": "Shop from 16895+ authentic medicines, personal care & wellness products. Best prices, fast",
+  "canon": "https://www.drmorepenpharmacy.com/products",
+  "robots": "index, follow",
+  "h1": 1,
+  "ld": [],
+  "kb": 1956
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/category/generic-chronic",
+  "code": "200",
+  "title": "Generic-chronic | Dr Morepen Pharmacy",
+  "desc": "Shop from 16895+ authentic medicines, personal care & wellness products. Best prices, fast",
+  "canon": "https://www.drmorepenpharmacy.com/products",
+  "robots": "index, follow",
+  "h1": 1,
+  "ld": [],
+  "kb": 1955
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/category/generic-non-chronic",
+  "code": "200",
+  "title": "Generic-non-chronic | Dr Morepen Pharmacy",
+  "desc": "Shop from 16895+ authentic medicines, personal care & wellness products. Best prices, fast",
+  "canon": "https://www.drmorepenpharmacy.com/products",
+  "robots": "index, follow",
+  "h1": 1,
+  "ld": [],
+  "kb": 1956
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/category/non-chronic",
+  "code": "200",
+  "title": "Non-chronic | Dr Morepen Pharmacy",
+  "desc": "Shop from 16895+ authentic medicines, personal care & wellness products. Best prices, fast",
+  "canon": "https://www.drmorepenpharmacy.com/products",
+  "robots": "index, follow",
+  "h1": 1,
+  "ld": [],
+  "kb": 1956
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/category/equipments",
+  "code": "200",
+  "title": "Equipments | Dr Morepen Pharmacy",
+  "desc": "Shop from 10+ authentic medicines, personal care & wellness products. Best prices, fast de",
+  "canon": "https://www.drmorepenpharmacy.com/products",
+  "robots": "index, follow",
+  "h1": 1,
+  "ld": [],
+  "kb": 280
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/category/fmhg",
+  "code": "200",
+  "title": "Fmhg | Dr Morepen Pharmacy",
+  "desc": "Shop from 16895+ authentic medicines, personal care & wellness products. Best prices, fast",
+  "canon": "https://www.drmorepenpharmacy.com/products",
+  "robots": "index, follow",
+  "h1": 1,
+  "ld": [],
+  "kb": 1956
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/category/fmcg",
+  "code": "200",
+  "title": "Fmcg | Dr Morepen Pharmacy",
+  "desc": "Shop from 16895+ authentic medicines, personal care & wellness products. Best prices, fast",
+  "canon": "https://www.drmorepenpharmacy.com/products",
+  "robots": "index, follow",
+  "h1": 1,
+  "ld": [],
+  "kb": 1954
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/category/cronic-",
+  "code": "200",
+  "title": "Cronic- | Dr Morepen Pharmacy",
+  "desc": "Shop from 16895+ authentic medicines, personal care & wellness products. Best prices, fast",
+  "canon": "https://www.drmorepenpharmacy.com/products",
+  "robots": "index, follow",
+  "h1": 1,
+  "ld": [],
+  "kb": 1956
+ },
+ {
+  "u": "https://www.drmorepenpharmacy.com/category/medicine",
+  "code": "200",
+  "title": "Medicine | Dr Morepen Pharmacy",
+  "desc": "Shop from 16895+ authentic medicines, personal care & wellness products. Best prices, fast",
+  "canon": "https://www.drmorepenpharmacy.com/products",
+  "robots": "index, follow",
+  "h1": 1,
+  "ld": [],
+  "kb": 1956
+ }
+]
