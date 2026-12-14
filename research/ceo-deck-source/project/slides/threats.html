@@ -1,0 +1,16 @@
+<section id="threats" class="sand">
+<div class="head r1">
+<p class="eyebrow">Security threats</p>
+<h2 class="title">Five things a stranger could do <i>today</i></h2>
+</div>
+<div style="display:flex; flex-direction:column">
+<div class="trow r2" style="border-top:none; padding-top:0"><p class="label" style="grid-column:2">Threat</p><p class="label">How the code allows it</p><p class="label">What it means</p></div>
+<div class="trow r2"><p class="badge">1</p><p class="h3">Sign in as any customer</p><p class="txt">The OTP login can be bypassed; a test number skips OTP in production.</p><p class="txt"><b>Every account,</b> order and prescription is open.</p></div>
+<div class="trow r2"><p class="badge">2</p><p class="h3">Mark an order as paid</p><p class="txt">The app sends the payment status; signatures go unchecked.</p><p class="txt"><b>Free goods</b> and books that don’t reconcile.</p></div>
+<div class="trow r3"><p class="badge">3</p><p class="h3">Read prescriptions</p><p class="txt">Public storage links, and storage keys any user can decrypt.</p><p class="txt"><b>Health data exposed:</b> a reportable breach.</p></div>
+<div class="trow r3"><p class="badge">4</p><p class="h3">Take over the admin</p><p class="txt">A default Super Admin password; self-promotion; no lockout.</p><p class="txt"><b>Prices, stock, refunds</b> and all customer data.</p></div>
+<div class="trow r4"><p class="badge">5</p><p class="h3">Misuse the health chat</p><p class="txt">The OpenAI key sits on the phone; no guardrails, no emergency routing.</p><p class="txt"><b>Unsafe medical answers</b> under the Morepen name, on our bill.</p></div>
+</div>
+<div class="foot"><p class="fl">Attack paths read from the code, not tried · confirm with an independent penetration test</p><p class="pg"></p></div>
+<aside>These are attack paths the reviewers read in the code; nobody attacked the live system. An independent penetration test (VAPT) should confirm each one. 1: mobile backend checklist (Authentication and authorization, Critical): the OTP login can be used to sign in as any customer; a test phone number skips OTP in production; no rate limiting on OTP verification. 2: the order update accepts payment status and owner fields from the app (Critical); the admin backend does not verify Razorpay signatures; the Razorpay secret key is on the device, which also allows refunds and forged webhooks (app review C2). 3: prescription images are publicly readable in S3 (admin checklist); AWS keys with read and write access to the prescription bucket are sent to the device in a form any logged-in user can decrypt (app review C1). Under the DPDP Act this is a personal data breach to notify. 4: default Super Admin created on startup with a hard-coded weak password; any team member can promote themselves to Super Admin; the “teammates” permission allows taking over the Super Admin account; no login lockout. 5: app review C3 and M1: symptoms and health questions go from the phone straight to OpenAI with no backend, no rate limit, no system prompt, no disclaimers and no emergency routing; the paid AI service has no usage limit, so a leaked key runs up cost.</aside>
+</section>

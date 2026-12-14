@@ -1,0 +1,15 @@
+<section id="symptoms" class="sand">
+<div class="head r1">
+<p class="eyebrow">Current state · from complaint to cause</p>
+<h2 class="title">Each complaint traces back to the <i>code</i></h2>
+</div>
+<table class="tbl r2">
+<tr><th style="width:39%">What the customer wrote</th><th style="width:45%">What the code review found</th><th style="width:16%">Source</th></tr>
+<tr><td style="font-style:italic; color:#101A3C">“App showed ‘Order Confirmed’… next morning ‘Payment Failed’, but my money was already deducted.” · Apr 2026</td><td>A payment can succeed while the order is never confirmed. There is no retry and no payment webhook to reconcile it.</td><td>App review, H4</td></tr>
+<tr><td style="font-style:italic; color:#101A3C">“After your latest update the application is totally destroyed. No items could be found in the Search.” · Mar 2026</td><td>No CI pipeline and no automated tests before release. Builds run on the production server, with no rollback.</td><td>Checklist, DevOps</td></tr>
+<tr><td style="font-style:italic; color:#101A3C">“Chat also is not working… there is no helpline number to call.” · Mar 2026</td><td>Chat can run on one server only, and every release disconnects all live chats. Nothing monitors it or raises an alert.</td><td>Chat checklist</td></tr>
+<tr><td style="font-style:italic; color:#101A3C">“Asked when I can expect the refund… no response.” · Nov 2026</td><td>Likely cause: failed payment events are answered as successes, so lost refunds and payments go unnoticed.</td><td>Backend checklist</td></tr>
+</table>
+<div class="foot"><p class="fl">Quotes verbatim from Google Play, lightly trimmed · findings from the December 2026 code reviews</p><p class="pg"></p></div>
+<aside>The purpose of this slide: these complaints are not matters of opinion or bad luck. Each matches a specific defect that the code reviews found independently, before anyone read the reviews. Row 1: review of 21 April 2026 (1 star). The mobile-app code review, finding H4: payment can succeed without the order being confirmed; there is no retry or payment webhook (RazorpayService.ts:32-36, userSaga.ts:293-318). The admin backend also does not verify Razorpay payment signatures. Row 2: review of 12 March 2026. The checklist found no CI pipeline or automated tests before deployment in any backend; builds run on the production server; no rollback step. Row 3: reviews of 20 March and 16 November 2026. The chat service can only run as a single instance (a second would disconnect active chats); each deploy disconnects all live chats; no APM, metrics or alerting; the health endpoint does not check the database. Row 4 is marked “likely cause”: the mobile backend returns HTTP 200 for errors, including payment webhook failures, so failures look like normal traffic and are easy to miss. This link should be confirmed against payment and refund logs.</aside>
+</section>

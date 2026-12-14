@@ -1,0 +1,28 @@
+<section id="posture" class="navy">
+<div class="head r1">
+<p class="eyebrow">Security and engineering posture</p>
+<h2 class="title">Three of 81 engineering controls <i>passed</i></h2>
+</div>
+<div style="display:flex; gap:56px; align-items:flex-start">
+<div style="flex:1; display:flex; flex-direction:column; gap:36px">
+<div class="r2" style="display:flex; flex-direction:column; gap:14px">
+<div class="bar"><div style="width:4%; background:#7FB58A"></div><div style="width:50%; background:#F6B26B"></div><div style="width:46%; background:#E0473D"></div></div>
+<div style="display:flex; gap:40px"><p class="txt"><b>3 passed</b></p><p class="txt"><b>41 partial</b></p><p class="txt"><b>37 failed</b> · overall score 0.29, grade F</p></div>
+</div>
+<table class="tbl r3">
+<tr><th style="width:34%">Service</th><th style="width:22%">Grade</th><th style="width:24%">Pass / part / fail</th><th style="width:20%">Crit / high</th></tr>
+<tr><td>Admin backend</td><td style="background:#B3261E; color:#FFFDF9; font-weight:700">F · critical risk</td><td>1 / 15 / 12</td><td>3 / 8</td></tr>
+<tr><td>Chat service</td><td style="background:#B3261E; color:#FFFDF9; font-weight:700">F · critical risk</td><td>1 / 8 / 16</td><td>3 / 4</td></tr>
+<tr><td>Mobile backend</td><td style="background:#F37216; color:#101A3C; font-weight:700">D · poor</td><td>1 / 18 / 9</td><td>3 / 7</td></tr>
+<tr><td>Mobile app</td><td style="background:#B3261E; color:#FFFDF9; font-weight:700">Not ready</td><td>Code review</td><td>3 / 6</td></tr>
+</table>
+<p class="txt r4" style="width:900px"><b>Admin system SonarQube security rating: E,</b> the lowest grade. Its “quality gate: OK” has no conditions set, so it checks nothing.</p>
+</div>
+<div class="r3" style="width:500px; display:flex; flex-direction:column; gap:16px">
+<img class="shot" src="/_blob/b85e6c12f0c7adfffc8934d0c0571f27" alt="SonarQube report cover for ac-admin-backend: quality gate OK; Reliability C, Security E, Maintainability A" style="width:500px; height:253px">
+<img class="shot" src="/_blob/0931ffa8020aec23876cdb40524d1cab" alt="Mobile app code review: overall verdict ‘Not ready for production’; three critical issues expose AWS, Razorpay and OpenAI credentials" style="width:500px; height:320px">
+</div>
+</div>
+<div class="foot"><p class="fl">Sources: engineering checklist, SonarQube (10 Dec 2026), mobile app code review</p><p class="pg"></p></div>
+<aside>The engineering checklist scored each backend against standard controls in nine areas: security, performance, scalability, code quality, API, database, observability, DevOps, compliance and maintainability. Across 81 parameters: 3 passed, 41 partial, 37 failed. Overall score 0.29, grade F (Critical risk). Admin backend 28 parameters, 1/15/12, score 0.30, F, 47 findings of which 3 critical and 8 high. Chat service 25 parameters, 1/8/16, score 0.20, F, 26 findings, 3 critical, 4 high. Mobile backend 28 parameters, 1/18/9, score 0.36, D (Poor), 28 findings, 3 critical, 7 high. Mobile app: independent code review, 3 critical and 6 high issues, verdict “NOT READY FOR PRODUCTION”. SonarQube, admin backend: 35,681 lines, 483 open issues (1 blocker, 140 critical), Security rating E, security review rating E with 0% of 8 hotspots reviewed, Reliability C. Its quality gate shows OK only because the gate returned no explicit conditions, so it tested nothing. The chat service failed its quality gate outright (Reliability C). Fair note: SonarQube rated the chat service Security A and the admin backend Maintainability A; the checklist, which reads the code by hand, found the critical access-control gaps that automated scanners miss.</aside>
+</section>

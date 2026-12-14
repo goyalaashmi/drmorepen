@@ -1,0 +1,21 @@
+<section id="seo" class="sand">
+<div class="head r1">
+<p class="eyebrow">Current state · search and discoverability</p>
+<h2 class="title">What Google sees: broken policies and stock <i>codes</i></h2>
+</div>
+<div style="display:flex; gap:56px; align-items:flex-start">
+<div class="r2" style="width:640px; display:flex; flex-direction:column; gap:20px">
+<img class="shot" src="/_blob/15bb446cca0c9499cd9324d99c89d8b0" alt="The public category page ‘Cronic-’ on drmorepenpharmacy.com, showing 16894 results and filters named Chronic, Non Chronic, FMHG and FMCG" style="width:640px; height:256px">
+<img class="shot" src="/_blob/a8cfc41b653ecd10bc55488650014f69" alt="The Privacy Policy address listed in the sitemap returns ‘404: This page could not be found’" style="width:640px; height:333px">
+</div>
+<div class="r3" style="flex:1; display:flex; flex-direction:column; gap:0; border-top:1px solid #DCCFBC">
+<p class="txt" style="padding:14px 0; border-bottom:1px solid #DCCFBC"><b>The sitemap sends Google to 404s</b> for the Privacy Policy and Terms. No Terms page exists at all.</p>
+<p class="txt" style="padding:14px 0; border-bottom:1px solid #DCCFBC"><b>ERP codes are public categories:</b> “Cronic-”, “Fmhg”, “Fmcg”. Each is a 1.9 MB page of all 16,894 products, and none can rank.</p>
+<p class="txt" style="padding:14px 0; border-bottom:1px solid #DCCFBC"><b>Six core pages have no title or description:</b> About, Contact, FAQ, Shipping, Refunds, QR scanner.</p>
+<p class="txt" style="padding:14px 0; border-bottom:1px solid #DCCFBC"><b>Product pages carry 3–8 main headings;</b> typos like “Xtra Storng”; snacks sold as pharmacy.</p>
+<p class="txt" style="padding:14px 0"><b>A full duplicate site without “www”,</b> and no browser security headers.</p>
+</div>
+</div>
+<div class="foot"><p class="fl">Crawl of the three sitemaps and 53 sample pages, 14 Dec 2026</p><p class="pg"></p></div>
+<aside>Method: we read robots.txt and all three sitemaps (9 core pages, 16,889 products, 11 categories) and fetched a sample of 53 pages on 14 December 2026. Policies: sitemap.xml lists /privacy-policy and /terms-and-conditions; both return 404. The real privacy page is at /privacy-policies. No Terms and Conditions page could be found, yet the privacy policy defines its services “as defined in the Terms and Conditions”. Categories: the category sitemap exposes ERP-style codes as customer-facing pages: Chronic, “Chronic-”, “Cronic-” (misspelt), Fmhg, Fmcg, Generic-chronic, Generic-non-chronic, Non-chronic, Surgical-basic, Medicine, Equipments. Each canonicalises to /products, so Google is told not to rank them, and most render all 16,894 products in about 1.9 MB of HTML. Core pages: About-Us, Contact-Us, faq, shiping-policy (sic), payments-returns-refund and QrScanner were served with no title, meta description or canonical tag. Product pages: 3 to 8 H1 headings each in the sample; catalogue typos such as “Vicks Vaporub Xtra Storng” and “Otrivin Nasal Spray Peadiatric”; non-pharmacy items such as Haldiram Aloo Bhujia. drmorepenpharmacy.com without www returns the full site (200) rather than redirecting; the canonical tag limits the damage. Response headers show no HSTS, Content-Security-Policy, X-Frame-Options or X-Content-Type-Options, and advertise “x-powered-by: Next.js”.</aside>
+</section>

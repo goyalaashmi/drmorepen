@@ -1,0 +1,24 @@
+<section id="compliance" class="sand">
+<div class="head r1">
+<p class="eyebrow">Compliance posture</p>
+<h2 class="title">Where the platform falls short of the <i>law</i></h2>
+</div>
+<div style="display:flex; gap:56px; align-items:flex-start">
+<table class="tbl r2" style="flex:1">
+<tr><th style="width:30%">Rule</th><th style="width:70%">Gap found</th></tr>
+<tr><td><b>DPDP Act</b> · security safeguards</td><td>Public prescriptions, keys on phones, health data in logs. Penalty up to ₹250 crore.</td></tr>
+<tr><td><b>DPDP Act</b> · breach notice</td><td>No monitoring or export log, so a breach may go unseen and unreported. Up to ₹200 crore.</td></tr>
+<tr><td><b>DPDP Act</b> · privacy notice</td><td>The policy names drmorepen.com, lists “appointments”, omits the AI chat. The Terms page is missing.</td></tr>
+<tr><td><b>Drugs Rules</b> · Schedule H1</td><td>H1 medicines are not checked, and the prescription check runs only on the phone.</td></tr>
+<tr><td><b>App stores</b> · data safety</td><td>Play says “no data shared with third parties”; health questions go to OpenAI. To review.</td></tr>
+<tr><td><b>Razorpay</b> · merchant terms</td><td>The secret key ships to every phone. To validate with Razorpay.</td></tr>
+</table>
+<div class="r3" style="width:600px; display:flex; flex-direction:column; gap:16px">
+<img class="shot" src="/_blob/3b264079de2c20c2fac3d42603883049" alt="The live Dr. Morepen Pharmacy privacy policy, with the website named as www.drmorepen.com highlighted" style="width:600px; height:122px">
+<img class="shot" src="/_blob/499ae8f4fd3e054466c4dd5a3c06e7a6" alt="The privacy policy listing ‘history of the appointments made by you’ among the data collected, highlighted" style="width:600px; height:156px">
+<img class="shot" src="/_blob/76b63d0e8a88fa8ca829066e68d0f9da" alt="The Dr. Morepen Pharmacy Google Play data safety section: ‘No data shared with third parties’" style="width:600px; height:277px">
+</div>
+</div>
+<div class="foot"><p class="fl">For legal confirmation · DPDP Rules notified Nov 2025, main duties from about May 2027</p><p class="pg"></p></div>
+<aside>For counsel to confirm; this is an engineering reading, not legal advice. DPDP Act 2023: the Rules were notified in November 2025 with an 18-month phase-in, so the main obligations apply from about May 2027. The Act’s schedule sets penalties of up to ₹250 crore for failing to take reasonable security safeguards and up to ₹200 crore for failing to notify a personal data breach to the Board and the people affected. Today the platform stores prescriptions publicly, ships cloud keys to devices and writes health data to logs; it also has no monitoring, no alerting and no audit log of customer-data exports, which makes detection, and therefore notification, unlikely. Privacy notice: the live policy at /privacy-policies says it covers “the app, Dr Morepen Pharmacy, and website www.drmorepen.com”, lists “history of the appointments made by you” and “data regarding your medical qualifications, registrations and certifications”, and does not mention AI processing or OpenAI. It refers to Terms and Conditions that cannot be found; the sitemap’s /privacy-policy and /terms-and-conditions both return 404. Schedule H1: H1 drugs must be sold only on prescription, with a register kept; the app sets is_prescription_required only for schedule type “H”, on the client (app review H3). Store declarations: Google Play says “No data shared with third parties”; the App Store lists health data as “not linked to you”. Transfers to service providers may not count as sharing under store rules, so this needs review rather than a conclusion. Razorpay: a merchant’s secret key on customer devices likely breaches its integration terms; confirm with Razorpay.</aside>
+</section>
