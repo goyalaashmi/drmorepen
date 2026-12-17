@@ -1,19 +1,26 @@
 <section id="verdict">
 <div class="head r1">
-<p class="eyebrow">The verdict</p>
-<h2 class="title" style="width:1560px">The current platform puts customers, revenue and the brand at <i>risk</i>, today</h2>
+<p class="eyebrow">Executive summary</p>
+<h2 class="title" style="width:1600px">The platform is not production-grade for regulated health commerce; all four domains rate high or <i>critical</i></h2>
 </div>
-<div class="r2" style="display:grid; grid-template-columns:repeat(4, 1fr); gap:24px">
-<div class="card rule-red" style="gap:16px"><p class="big">1.85★</p><p class="txt"><b>Average of Play reviews since June 2026.</b> 10 of those 13 reviews give one star.</p></div>
-<div class="card rule-red" style="gap:16px"><p class="big">3/81</p><p class="txt"><b>Engineering controls passed</b> across the three backends. Overall grade: F.</p></div>
-<div class="card rule-red" style="gap:16px"><p class="big">30</p><p class="txt"><b>Critical and high findings</b> in the backends (9 critical, 21 high), plus 3 critical in the app.</p></div>
-<div class="card rule-red" style="gap:16px"><p class="big">9.1<span style="font-size:56px"> MB</span></p><p class="txt"><b>Mobile homepage weight,</b> 3.4× PharmEasy. Speed Index 9.3 s; Google’s target is 3.4 s.</p></div>
+<div style="display:flex; gap:48px; align-items:stretch">
+<div class="r2" style="width:460px; background:#101A3C; border-radius:20px; padding:32px; display:flex; flex-direction:column; gap:16px">
+<p class="label" style="color:#B9C0D6">Overall assessment</p>
+<p class="big" style="color:#F37216; font-size:96px">Critical</p>
+<p class="txt" style="color:#D9DEEC">Engineering checklist grade <b style="color:#F6EFE4">F</b> (score 0.29); mobile app verdict <b style="color:#F6EFE4">“not ready for production”</b>.</p>
 </div>
-<div class="r3" style="display:grid; grid-template-columns:repeat(3, 1fr); gap:48px; border-top:1px solid #E6DCCD; padding-top:32px">
-<div style="display:flex; gap:20px"><p class="badge">1</p><p class="txt" style="flex:1"><b>Customers are complaining in public.</b> “Scam” and “fraud” now sit next to the Morepen name.</p></div>
-<div style="display:flex; gap:20px"><p class="badge">2</p><p class="txt" style="flex:1"><b>Customer and health data is at risk.</b> The code lets any logged-in user reach other customers’ orders, prescriptions and family addresses.</p></div>
-<div style="display:flex; gap:20px"><p class="badge">3</p><p class="txt" style="flex:1"><b>The problems are built in.</b> The same failures recur across all five codebases, so one-off fixes won’t close them.</p></div>
+<table class="tbl r3" style="flex:1">
+<tr><th style="width:30%">Domain</th><th style="width:16%">Rating</th><th style="width:54%">Basis</th></tr>
+<tr><td><b>Security and data protection</b></td><td><p class="pill crit">Critical</p></td><td>12 critical findings; customer records reachable by any logged-in user</td></tr>
+<tr><td><b>Engineering and resilience</b></td><td><p class="pill crit">Critical</p></td><td>3 of 81 controls pass; no CI pipeline, no monitoring, 0% test coverage (admin)</td></tr>
+<tr><td><b>Regulatory compliance</b></td><td><p class="pill high">High</p></td><td>Gaps against DPDP security-safeguard and breach-notice duties; subject to legal review</td></tr>
+<tr><td><b>Digital experience and growth</b></td><td><p class="pill high">High</p></td><td>3.2★ against 4.4–4.6★ for national peers; mobile Speed Index 9.3 s against a 3.4 s target</td></tr>
+</table>
 </div>
-<div class="foot"><p class="fl">Dr. Morepen · Platform health review · Confidential</p><p class="pg"></p></div>
-<aside>One-slide summary for the CEO. 1.85 stars: the average of the 13 Google Play reviews posted between 1 June and 5 December 2026; 10 of them are one star. The listing shows 3.2 stars from 113 ratings overall. 3 of 81: the December 2026 engineering checklist scored 81 parameters across the mobile backend, admin backend and chat service; 3 passed, 41 were partial, 37 failed; overall score 0.29, grade F (Critical risk). 9 critical and 21 high: findings from the same checklist (113 in total). Separately, the independent mobile-app code review found 3 critical issues (AWS, Razorpay secret and OpenAI keys exposed on the device) and rated the app “Not ready for production”. 9.1 MB: Lighthouse 12.8 mobile runs on the homepage, 14 December 2026, measured 9.07 MB and 9.18 MB; PharmEasy weighed 2.65 MB in the same test (3.4 times less). Speed Index 9.3 seconds in both runs; Google rates a mobile Speed Index above 5.8 s as poor and under 3.4 s as good. Data at risk: the mobile backend checklist (Critical) found that any logged-in user can open other customers’ orders, prescriptions, family addresses and AI health memories, and change their orders; the OTP login can also be used to sign in as any customer. These are read from the code, not tested on the live system. The three takeaways structure the rest of the deck: what customers experience, what is exposed, and why it goes deeper than any single fix.</aside>
+<div class="r4" style="display:flex; gap:24px; align-items:baseline; border-top:1px solid #E6DCCD; padding-top:28px">
+<p class="label" style="color:#254AA5; flex:none">Decisions sought</p>
+<p class="txt">Approve 72-hour containment · commission an independent penetration test and DPDP gap review · adopt release standards for all platform changes</p>
+</div>
+<div class="foot"><p class="fl">Dr. Morepen · Digital platform risk assessment · Confidential</p><p class="pg"></p></div>
+<aside>Ratings use a four-point scale (Low, Medium, High, Critical) assigned per domain by the review team from the source findings; individual finding severities are those of the source reports. Overall: the December 2026 engineering checklist scored 81 parameters across the mobile backend, admin backend and chat service: 3 passed, 41 partial, 37 failed; overall score 0.29, grade F, labelled “Critical risk” in the checklist. The independent mobile-app code review rated the app “NOT READY FOR PRODUCTION”. Security and data protection, Critical: 9 critical findings in the backends plus 3 critical in the app (AWS, Razorpay secret and OpenAI keys exposed on the device) make 12. The mobile backend checklist found that any logged-in user can open other customers’ orders, prescriptions, family addresses and AI health memories (OWASP API Security Top 10, API1:2023 Broken Object Level Authorization). Engineering and resilience, Critical: no CI pipeline or automated tests before deployment in any backend; builds run on the production server; no APM, metrics or alerting; SonarQube measured 0% test coverage on the admin backend (35,681 lines). Regulatory compliance, High: gaps against the DPDP Act 2023 section 8(5) (reasonable security safeguards) and 8(6) (breach intimation); rated High rather than Critical because legal applicability and timing (DPDP Rules notified November 2025, main duties from about May 2027) are for counsel to confirm. Digital experience, High: Google Play India, 15 December 2026: Dr. Morepen Pharmacy 3.2★ (113 ratings); Apollo 24/7 and Tata 1mg 4.6★, PharmEasy 4.5★, Netmeds and MedPlus 4.4★. Lighthouse 12.8 mobile, 14 December 2026: Speed Index 9.3 s in both runs; Lighthouse treats under 3.4 s as good. All code findings are from static review, not tested on the live system; decision 2 is designed to confirm them.</aside>
 </section>

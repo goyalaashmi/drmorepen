@@ -1,17 +1,17 @@
 <section id="deeper" class="sand">
 <div class="head r1">
-<p class="eyebrow">Why fixing on request won’t work</p>
-<h2 class="title">Why it runs deeper than any single <i>fix</i></h2>
+<p class="eyebrow">Root-cause analysis</p>
+<h2 class="title">Findings stem from absent engineering controls, so point remediation will not <i>hold</i></h2>
 </div>
 <table class="tbl r2">
-<tr><th style="width:27%">What we see</th><th style="width:33%">The missing foundation</th><th style="width:40%">Why a patch won’t hold</th></tr>
-<tr><td>Keys exposed on phones</td><td>The app is built to download secrets</td><td style="color:#B3261E; font-weight:700">Rotate the keys, and the app downloads the new ones</td></tr>
-<tr><td>“Money deducted, no order”</td><td>Missed confirmations are never retried</td><td style="color:#101A3C">Fixing one order doesn’t stop the next</td></tr>
-<tr><td>Search broke after an update</td><td>No tests, no CI, no rollback</td><td style="color:#101A3C">The next release can break it again</td></tr>
-<tr><td>Other customers’ orders readable</td><td>Logins check who you are, not what you own, in three services</td><td style="color:#101A3C">Closing the gaps found leaves the ones not yet found</td></tr>
-<tr><td>“Cronic-” and “Fmhg” pages</td><td>Internal codes go straight to the public site</td><td style="color:#101A3C">Each new code can become a public page</td></tr>
-<tr><td>Policy 404s, a policy for another site</td><td>No sign of legal or content review</td><td style="color:#101A3C">The next page can ship the same way</td></tr>
+<tr><th style="width:27%">Observed symptom</th><th style="width:33%">Root cause</th><th style="width:40%">Why point remediation is insufficient</th></tr>
+<tr><td>Secrets exposed on devices</td><td>Architecture delivers secrets to the client</td><td style="color:#B3261E; font-weight:700">Rotated keys are delivered to devices again</td></tr>
+<tr><td>Payments without confirmed orders</td><td>No retry or reconciliation of confirmations</td><td style="color:#101A3C">Correcting individual orders does not prevent recurrence</td></tr>
+<tr><td>Regressions after releases</td><td>No automated testing, CI or rollback</td><td style="color:#101A3C">Each release carries the same regression risk</td></tr>
+<tr><td>Cross-customer data access</td><td>Authorisation checks identity, not ownership, in three services</td><td style="color:#101A3C">Closing known endpoints leaves unknown ones open</td></tr>
+<tr><td>ERP codes as public categories</td><td>No mapping layer between ERP and storefront</td><td style="color:#101A3C">Each new internal code can become a public page</td></tr>
+<tr><td>Broken and inaccurate policy pages</td><td>No legal or content review before publishing</td><td style="color:#101A3C">Future pages ship through the same process</td></tr>
 </table>
-<div class="foot"><p class="fl">Each row pairs a visible symptom with a missing capability named in the reviews or seen on the live site</p><p class="pg"></p></div>
+<div class="foot"><p class="fl">Root causes as named in the source reviews or observed on the live site</p><p class="pg"></p></div>
 <aside>The core argument. Point fixes close the issues someone has found; they do not add the capability whose absence created them, so new issues of the same kind keep appearing. Row 1 is the clearest example: the backend is designed to send AWS, Razorpay and OpenAI keys to the app (the mobile app review says these “require backend-level changes alongside mobile application updates”). Rotating the keys without changing that design simply sends the new keys to the app. Row 2: after payment the app confirms the order with one call and only logs a failure, with no retry (app review H4); the backend’s payment webhook answers failures with HTTP 200, so Razorpay does not resend them (mobile backend checklist). Fixing individual stuck orders leaves both gaps. Row 3: without tests and CI, any release can break search, checkout or login again; the March 2026 review describes search failing after an update, though its exact cause is not known. Row 5: the categories carry ERP-style codes (Fmhg, Fmcg, Cronic-), which suggests no merchandising layer between stock data and the site. Row 6: the sitemap points to policy addresses that return 404, and the privacy policy names www.drmorepen.com and lists appointments and medical qualifications; the store-site code review calls it “copied from another business” in appearance. Row 4: authorization is missing as a model across the mobile backend, admin backend and chat service; patching the endpoints a reviewer found leaves those nobody has looked at. Other examples in the reviews: 2 MB banner images (no image pipeline or performance budget); production running on a “pharmacyappdev.link” domain (test and live not separated); release builds that silently fall back to the debug signing key.</aside>
 </section>

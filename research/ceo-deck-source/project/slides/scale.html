@@ -1,27 +1,27 @@
 <section id="scale">
 <div class="head r1">
-<p class="eyebrow">Scalability and visibility</p>
-<h2 class="title">It can’t grow safely, or see when it <i>breaks</i></h2>
+<p class="eyebrow">Scalability and observability</p>
+<h2 class="title">The platform cannot scale horizontally, and failures go <i>undetected</i></h2>
 </div>
 <div style="display:grid; grid-template-columns:1fr 1fr; gap:56px">
 <div class="r2" style="display:flex; flex-direction:column">
-<p class="label" style="padding-bottom:12px">Can’t scale</p>
-<p class="txt" style="padding:14px 0; border-top:1px solid #E6DCCD"><b>Chat runs on one server.</b> Adding a second would cut live chats.</p>
-<p class="txt" style="padding:14px 0; border-top:1px solid #E6DCCD"><b>11 scheduled jobs run on every server,</b> so more servers mean duplicate customer messages.</p>
-<p class="txt" style="padding:14px 0; border-top:1px solid #E6DCCD"><b>Account creation breaks</b> when more than one server runs.</p>
-<p class="txt" style="padding:14px 0; border-top:1px solid #E6DCCD"><b>Every stock check opens a new ERP connection,</b> with 2-minute timeouts.</p>
-<p class="txt" style="padding:14px 0; border-top:1px solid #E6DCCD"><b>No rate limits anywhere:</b> OTP texts can be triggered without limit, at our cost.</p>
+<p class="label" style="padding-bottom:12px">Scalability constraints</p>
+<p class="txt" style="padding:14px 0; border-top:1px solid #E6DCCD"><b>Chat is limited to a single instance;</b> a second would disconnect live sessions.</p>
+<p class="txt" style="padding:14px 0; border-top:1px solid #E6DCCD"><b>11 scheduled jobs run on every instance,</b> duplicating customer messages at scale.</p>
+<p class="txt" style="padding:14px 0; border-top:1px solid #E6DCCD"><b>Account creation fails</b> when more than one instance runs.</p>
+<p class="txt" style="padding:14px 0; border-top:1px solid #E6DCCD"><b>Each stock check opens a new ERP connection,</b> with 2-minute timeouts.</p>
+<p class="txt" style="padding:14px 0; border-top:1px solid #E6DCCD"><b>No rate limiting:</b> OTP SMS can be triggered without limit, at company cost.</p>
 </div>
 <div class="r3" style="display:flex; flex-direction:column">
-<p class="label" style="padding-bottom:12px">Can’t see</p>
-<p class="h3" style="padding:14px 0 18px; border-top:4px solid #B3261E">If the platform were breached today, we would likely not <i style="color:#B3261E">know</i>.</p>
-<p class="txt" style="padding:14px 0; border-top:1px solid #E6DCCD"><b>Sentry is installed but never switched on</b> in the admin system.</p>
-<p class="txt" style="padding:14px 0; border-top:1px solid #E6DCCD"><b>No metrics or alerts</b> in any backend; health checks skip the database.</p>
-<p class="txt" style="padding:14px 0; border-top:1px solid #E6DCCD"><b>Errors are reported as success,</b> so failures look like normal traffic.</p>
-<p class="txt" style="padding:14px 0; border-top:1px solid #E6DCCD"><b>No record</b> of who exported customer data or approved a prescription.</p>
+<p class="label" style="padding-bottom:12px">Detection capability</p>
+<p class="h3" style="padding:14px 0 18px; border-top:4px solid #B3261E">A breach in progress would be unlikely to be <i style="color:#B3261E">detected</i>.</p>
+<p class="txt" style="padding:14px 0; border-top:1px solid #E6DCCD"><b>Error tracking (Sentry) installed but not initialised</b> in admin.</p>
+<p class="txt" style="padding:14px 0; border-top:1px solid #E6DCCD"><b>No metrics or alerting</b> in any backend; health checks omit the database.</p>
+<p class="txt" style="padding:14px 0; border-top:1px solid #E6DCCD"><b>Errors returned as success,</b> masking failures as normal traffic.</p>
+<p class="txt" style="padding:14px 0; border-top:1px solid #E6DCCD"><b>No audit trail</b> of customer-data exports or prescription approvals.</p>
 </div>
 </div>
-<div class="r4" style="background:#101A3C; border-radius:16px; padding:18px 28px"><p class="txt" style="color:#F6EFE4"><b style="color:#F37216">What this blocks:</b> campuses beyond VIT Bhopal · the corporate programme · sale-day traffic · lab reports and the Life Graph</p></div>
+<div class="r4" style="background:#101A3C; border-radius:16px; padding:18px 28px"><p class="txt" style="color:#F6EFE4"><b style="color:#F37216">Strategic initiatives constrained:</b> campus expansion beyond VIT Bhopal · corporate programme · peak-sale traffic · lab reports and the Life Graph</p></div>
 <div class="foot"><p class="fl">Source: engineering checklist, scalability, observability and DevOps sections</p><p class="pg"></p></div>
 <aside>Scalability findings from the checklist. Chat service: can only run as a single instance; a second would disconnect active chats; a Socket.IO Redis adapter is needed. Admin backend: 11 scheduled jobs would run once per instance, sending duplicate customer notifications; some caches are per-process. Mobile backend: caching uses in-process memory only, not shared between servers, which breaks account creation when more than one server runs; jobs have no locking. Every ERP stock check opens a new SQL Server connection with 2-minute timeouts. No rate limiting on any API in any backend: OTP SMS can be triggered without limit (cost and SMS flooding), and OTP verification and the paid AI service are unlimited. Offset pagination with uncapped page size; imports and large exports run inside API requests and load whole files into memory. Visibility: Sentry is installed in the admin backend but never initialised; no APM, metrics or alerting in any backend (Slack is used only for business alerts); the chat and mobile health endpoints don’t check databases or queues; errors are returned with HTTP 200 (or 418); audit logs miss team-member changes, logins, customer data exports and prescription approvals (admin), and order, payment and account-deletion changes (mobile). Business link: the growth plans in the CX audit (more campuses after VIT Bhopal, a corporate programme, lab results, the Life Graph) all add load and sensitive data to a platform that can’t yet scale out or detect a breach.</aside>
 </section>

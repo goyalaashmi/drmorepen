@@ -1,22 +1,17 @@
 <section id="patient">
 <div class="head r1">
-<p class="eyebrow">Data protection · one patient’s view</p>
-<h2 class="title">One patient’s data, and everywhere it <i>goes</i></h2>
+<p class="eyebrow">Data protection · personal-data flows</p>
+<h2 class="title">Customer and health data leaves controlled boundaries at six <i>points</i></h2>
 </div>
-<div style="display:flex; gap:56px; align-items:flex-start">
-<div class="r2" style="width:440px; display:flex; flex-direction:column; gap:16px">
-<img class="photo" src="/_blob/b90fc8248097a66079a0ac8c7abf9a13" alt="A Dr. Morepen HOME clinician talking with an older woman in her living room" style="width:440px; height:500px">
-<p class="cite">Illustrative: a diabetic customer who orders a monthly refill and once asked the chat about her symptoms.</p>
-</div>
-<div class="r3" style="flex:1; display:grid; grid-template-columns:repeat(3, 1fr); gap:24px">
-<div class="card rule-red"><p class="label">Prescription photo</p><p class="strong">Public cloud storage</p><p class="txt">Anyone with the link can open it.</p></div>
-<div class="card rule-red"><p class="label">Orders, family addresses</p><p class="strong">Other customers’ accounts</p><p class="txt">Readable by any logged-in user; orders can be changed.</p></div>
-<div class="card rule-red"><p class="label">Symptoms in the chat</p><p class="strong">OpenAI, direct from the phone</p><p class="txt">No guardrails or server-side controls.</p></div>
-<div class="card rule-red"><p class="label">OTP and login tokens</p><p class="strong">Server and app logs</p><p class="txt">Kept in plain text beside customer data.</p></div>
-<div class="card rule-orange"><p class="label">Name and phone</p><p class="strong">Slack alerts</p><p class="txt">Copied into a staff chat tool.</p></div>
-<div class="card rule-orange"><p class="label">Shipment emails</p><p class="strong">A personal Gmail inbox</p><p class="txt">Hard-coded as the fallback address.</p></div>
-</div>
-</div>
-<div class="foot"><p class="fl">Sources: app code review, backend and chat checklists, checklist notes · December 2026</p><p class="pg"></p></div>
-<aside>A human view of the same findings. The patient is illustrative; every destination is a finding from the reviews. Prescription photo: prescription images and customer CSVs are stored in S3 as publicly readable (admin checklist); AWS keys with read and write access to that bucket are sent to the app in a form any logged-in user can decrypt (app review C1). Orders and family addresses: any user can open or change other customers’ orders; AI health memories and family addresses of others are readable (mobile backend checklist). Symptoms: the app sends health questions directly from the device to OpenAI with no backend, rate limit, system prompt, disclaimer or emergency routing (app review C3, M1). The reports do not cover contracts; whether a data processing agreement with OpenAI exists is for legal to check. OTP and tokens: the mobile backend logs OTP data, an API key, partner tokens and payment payloads; the chat service logs its token-signing secret, live tokens, chat messages and prescription links; when remote logging is enabled for a device, the app stores bearer tokens and full responses in Firestore, and clients can write those log documents (app review H1). Name and phone: the chat service sends customer name and phone to Slack. Shipment emails: when a customer has no email on file, a hard-coded personal Gmail address is sent to Shiprocket instead, so that inbox receives customers’ shipment notifications.</aside>
+<table class="tbl r2">
+<tr><th style="width:26%">Personal data</th><th style="width:22%">Where it goes</th><th style="width:30%">Control gap</th><th style="width:22%">Safeguard affected</th></tr>
+<tr><td><b>Prescription images</b></td><td>Public cloud storage</td><td>Readable by anyone holding the link</td><td style="color:#B3261E; font-weight:700">Access control</td></tr>
+<tr><td><b>Orders, family addresses, AI health notes</b></td><td>Other customers’ sessions</td><td>Readable by any logged-in user</td><td style="color:#B3261E; font-weight:700">Access control</td></tr>
+<tr><td><b>Health questions (AI chat)</b></td><td>OpenAI, directly from the device</td><td>No server-side controls or guardrails</td><td style="color:#B3261E; font-weight:700">Processor oversight</td></tr>
+<tr><td><b>OTPs, login tokens, secrets</b></td><td>Server and app logs</td><td>Stored in plain text beside customer data</td><td style="color:#B3261E; font-weight:700">Encryption and masking</td></tr>
+<tr><td><b>Customer name and phone</b></td><td>Slack</td><td>Copied into a staff messaging tool</td><td style="color:#C9560A; font-weight:700">Data minimisation</td></tr>
+<tr><td><b>Shipment notifications</b></td><td>A personal Gmail inbox</td><td>Hard-coded fallback address</td><td style="color:#C9560A; font-weight:700">Access control</td></tr>
+</table>
+<div class="foot"><p class="fl">Sources: app code review, backend and chat checklists · December 2026 · safeguard mapping for legal confirmation</p><p class="pg"></p></div>
+<aside>Personal-data flows that leave controlled boundaries; every row is a finding from the reviews. Safeguard categories follow the DPDP Rules 2025 security-safeguard provisions and data-protection principles, for counsel to confirm. Prescription photo: prescription images and customer CSVs are stored in S3 as publicly readable (admin checklist); AWS keys with read and write access to that bucket are sent to the app in a form any logged-in user can decrypt (app review C1). Orders and family addresses: any user can open or change other customers’ orders; AI health memories and family addresses of others are readable (mobile backend checklist). Symptoms: the app sends health questions directly from the device to OpenAI with no backend, rate limit, system prompt, disclaimer or emergency routing (app review C3, M1). The reports do not cover contracts; whether a data processing agreement with OpenAI exists is for legal to check. OTP and tokens: the mobile backend logs OTP data, an API key, partner tokens and payment payloads; the chat service logs its token-signing secret, live tokens, chat messages and prescription links; when remote logging is enabled for a device, the app stores bearer tokens and full responses in Firestore, and clients can write those log documents (app review H1). Name and phone: the chat service sends customer name and phone to Slack. Shipment emails: when a customer has no email on file, a hard-coded personal Gmail address is sent to Shiprocket instead, so that inbox receives customers’ shipment notifications.</aside>
 </section>
